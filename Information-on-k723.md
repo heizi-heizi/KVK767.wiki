@@ -1,14 +1,14 @@
 # Battle Statistics
 
-### Stats of TMI sh40:
+### Stats of TMI sh40: k765
 
 ![](https://i.imgur.com/Zb1cOD0.jpg)
 
-### Stats of SUX 屠夫 (the king)
+### Stats of SUX 屠夫 (the king) k765
 
 ![](https://i.imgur.com/YN97DqH.jpg)
 
-### Stats of Best player of KOR
+### Stats of Best player of KOR k765
 
 ![](https://i.imgur.com/5n6wMVY.jpg)
 
